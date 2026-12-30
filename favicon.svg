@@ -1,4 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="Lx1n Studios">
-  <rect width="32" height="32" fill="#F7F7F5"/>
-  <rect x="4" y="4" width="24" height="24" fill="#141414"/>
+  <rect width="32" height="32" fill="#000000"/>
+  <g fill="#F7F7F5">
+    <path transform="translate(0.158 20.757) scale(0.01303 -0.01303)" d="M103 0V730H228V116H538V0Z"/>
+    <path transform="translate(7.978 20.757) scale(0.01303 -0.01303)" d="M28 0 230 374 40 730H180L272 547Q282 527 290.0 508.5Q298 490 302 480Q305 490 313.0 508.5Q321 527 331 547L424 730H560L370 377L572 0H432L329 202Q319 222 310.5 241.0Q302 260 298 271Q294 260 286.0 241.0Q278 222 268 202L164 0Z"/>
+    <path transform="translate(15.798 20.757) scale(0.01303 -0.01303)" d="M84 0V110H274V619L83 477V609L251 730H399V110H552V0Z"/>
+    <path transform="translate(23.618 20.757) scale(0.01303 -0.01303)" d="M72 0V730H225L428 140Q425 172 421.5 215.5Q418 259 416.0 304.5Q414 350 414 384V730H528V0H375L174 590Q176 561 179.0 520.0Q182 479 184.0 436.0Q186 393 186 357V0Z"/>
+  </g>
 </svg>
