@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://noreservestudios.com/sitemap.xml
+Sitemap: https://lx1n.com/sitemap.xml
